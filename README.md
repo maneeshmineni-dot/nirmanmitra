@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Nirmanmitra
 
-# Run and deploy your AI Studio app
+A portfolio, interactive estimator, and AI-powered project consultation workspace for Nirmanmitra Construction, showcasing high-value projects in Telangana.
 
-This contains everything you need to run your app locally.
+## Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/fbf99fd3-ce34-4bc5-a8af-5cdbd897eec6
+- **Frontend:** React 19, Vite, Tailwind CSS v4, Motion, Lucide Icons
+- **Backend:** Express, TypeScript (`tsx`), Nodemailer
+- **AI:** Google Gemini API (`@google/genai`)
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env.local` and set your environment variables (including `GEMINI_API_KEY`).
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Scripts
+
+- `npm run dev` — start dev server (`tsx server.ts`)
+- `npm run build` — build frontend and bundle server into `dist/`
+- `npm run start` — run production server (`dist/server.cjs`)
+- `npm run lint` — TypeScript typecheck (`tsc --noEmit`)
